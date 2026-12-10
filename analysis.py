@@ -148,6 +148,7 @@ def chart_trends(egypt, world, north, out):
                  fontsize=9, color="#555555", x=0.01, ha="left")
     fig.tight_layout(rect=[0, 0, 1, 0.95])
     fig.savefig(out, dpi=200)
+    fig.savefig(out.replace(".png", ".svg"))
     plt.close(fig)
 
 
@@ -172,6 +173,7 @@ def chart_decomposition(dec, out):
         ax.spines[s].set_visible(False)
     fig.tight_layout()
     fig.savefig(out, dpi=200)
+    fig.savefig(out.replace(".png", ".svg"))
     plt.close(fig)
 
 
