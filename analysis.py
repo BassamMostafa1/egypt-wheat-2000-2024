@@ -171,7 +171,11 @@ def chart_decomposition(dec, out):
                  fontsize=11, loc="left")
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    fig.tight_layout()
+    fig.text(0.01, 0.01,
+             "Source: FAOSTAT, Crops and livestock products (QCL), item 15 wheat, "
+             "elements 5312/5510/5412. Three-year averages, 2010-2012 and 2022-2024.",
+             fontsize=7, color="#555555")
+    fig.tight_layout(rect=[0, 0.04, 1, 1])
     fig.savefig(out, dpi=200)
     fig.savefig(out.replace(".png", ".svg"))
     plt.close(fig)
