@@ -32,12 +32,16 @@ Nothing in this repository is typed in by hand: `analysis.py` downloads the bulk
 
 ## What the charts show
 
-`charts/fig1_egypt_wheat_trends.png`
+![Egypt: wheat production and harvested area, and yield against the world and the region](charts/fig1_egypt_wheat_trends.svg)
+
+![Where Egypt's extra wheat came from: area versus yield](charts/fig2_growth_decomposition.svg)
+
+`charts/fig1_egypt_wheat_trends.png` / `.svg`
 
 - Left panel: production and harvested area, 2000-2024. Production roughly tracks area in the early 2000s, then separates: from 2010 onward output moves up and down while area stays inside a narrow band of about 1.23 to 1.46 million hectares.
 - Right panel: yield in tonnes per hectare for Egypt, the world, and Northern Africa. Egypt sits far above both for the whole period, and the gap has not closed - the world and the region are catching up slowly, not converging.
 
-`charts/fig2_growth_decomposition.png`
+`charts/fig2_growth_decomposition.png` / `.svg`
 
 - Production +14.2 log points (= +15.2% in level terms).
 - Of which harvested area +6.3 log points (about 44% of the total).
@@ -56,12 +60,14 @@ Context figures: the harvested area ranged from 0.98 M ha (2001) to 1.46 M ha (2
 ## Files
 
 ```
-analysis.py                              the whole analysis, one file
-data/egypt_wheat_faostat_qcl.csv         cleaned series, Egypt 2000-2024, with FAOSTAT flags
-charts/fig1_egypt_wheat_trends.png       production and area; yield against the world and the region
-charts/fig2_growth_decomposition.png     the area-versus-yield split
+analysis.py                               the whole analysis, one file
+data/egypt_wheat_faostat_qcl.csv          cleaned series, Egypt 2000-2024, with FAOSTAT flags
+charts/fig1_egypt_wheat_trends.svg        production and area; yield against the world and the region
+charts/fig2_growth_decomposition.svg      the area-versus-yield split
 requirements.txt
 ```
+
+The charts are committed as SVG (vector, readable in the browser and in this README). Running the script also writes a 200 dpi PNG copy of each chart next to the SVG, for slides.
 
 ## How to run
 
